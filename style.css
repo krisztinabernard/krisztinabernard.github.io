@@ -85,3 +85,15 @@ margin : 20px;
   border-color: #c8e6c9;
   color: #2e7d32;
 }
+.skill-icons { display: flex; flex-wrap: wrap; gap: 12px; }
+.skill-icon-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #f4f4f4;
+  border: 1px solid #e0e0e0;
+  font-size: 14px;
+  color: #333;
+}
